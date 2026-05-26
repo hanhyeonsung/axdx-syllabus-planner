@@ -1,0 +1,29 @@
+{
+  "users": [
+    {
+      "id": "user-1",
+      "email": "student@example.com",
+      "createdAt": "2026-05-01T00:00:00Z"
+    }
+  ],
+  "tasks": [
+    {
+      "id": "task-1",
+      "title": "MIS 과제",
+      "dueDate": "2026-05-10",
+      "status": "todo",
+      "createdAt": "2026-05-01T00:00:00Z",
+      "completedAt": null
+    }
+  ],
+  "events": [
+    {
+      "eventName": "task_created",
+      "userId": "user-1",
+      "properties": {
+        "taskId": "task-1"
+      },
+      "timestamp": "2026-05-01T00:00:00Z"
+    }
+  ]
+}
